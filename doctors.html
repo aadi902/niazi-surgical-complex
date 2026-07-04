@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Doctors | Niazi Surgical Complex</title>
+    <meta name="description" content="Meet our board-certified consulting surgeons, specialists, and urologists practicing at Niazi Surgical Complex.">
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="assets/css/style.css" rel="stylesheet">
+    <style>
+        .doc-placeholder-img {
+            background: linear-gradient(135deg, #0d5c75 0%, #1ea896 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 320px;
+            color: #ffffff;
+        }
+        .doc-placeholder-img i {
+            font-size: 5rem;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar d-none d-lg-block">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div>
+                <span class="me-3"><i class="bi bi-geo-alt-fill text-gold me-1"></i> Shams Road, Quaidabad (Khushab)</span>
+                <span><i class="bi bi-clock-fill text-gold me-1"></i> 24/7 Emergency & ICU Support</span>
+            </div>
+            <div>
+                <a href="tel:03476040091" class="me-3"><i class="bi bi-telephone-fill text-gold me-1"></i> Helpline: 0347-6040091</a>
+                <a href="#" class="me-2"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="me-2"><i class="bi bi-twitter-x"></i></a>
+                <a href="#"><i class="bi bi-linkedin"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Bar -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-heart-pulse-fill"></i>
+                <div>
+                    <span class="d-block lh-1 text-primary-dark fs-4">NIAZI</span>
+                    <span class="d-block lh-1 text-muted small fw-semibold" style="font-size: 0.75rem; letter-spacing: 1.5px;">SURGICAL COMPLEX</span>
+                </div>
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="doctors.html">Find a Doctor</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact Us</a>
+                    </li>
+                    <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                        <a class="btn btn-premium-gold" href="appointment.html"><i class="bi bi-calendar-check me-2"></i>Book Appointment</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Subpage Banner -->
+    <section class="bg-gradient-teal text-white py-5 position-relative overflow-hidden">
+        <div class="container py-4 text-center">
+            <h1 class="display-4 font-heading fw-bold mb-2">Find a Surgeon / Specialist</h1>
+            <p class="lead opacity-75 mb-0">Browse through our consulting schedules, specialties, and qualifications.</p>
+        </div>
+    </section>
+
+    <!-- Search and Filters Section -->
+    <section class="py-5 bg-white shadow-sm">
+        <div class="container">
+            <div class="row g-4 justify-content-between align-items-center">
+                <!-- Search Input -->
+                <div class="col-lg-4 col-md-5">
+                    <div class="input-group">
+                        <span class="input-group-text bg-light border-end-0 text-muted"><i class="bi bi-search"></i></span>
+                        <input type="text" id="doctor-search" class="form-control bg-light border-start-0 ps-0" placeholder="Search by doctor name or skill...">
+                    </div>
+                </div>
+                <!-- Filter Buttons -->
+                <div class="col-lg-8 col-md-7 text-md-end">
+                    <div class="d-flex flex-wrap justify-content-md-end">
+                        <button class="filter-btn active" data-filter="all">All Specialties</button>
+                        <button class="filter-btn" data-filter="general">General Surgery</button>
+                        <button class="filter-btn" data-filter="laparoscopic">Laparoscopic</button>
+                        <button class="filter-btn" data-filter="urology">Urology</button>
+                        <button class="filter-btn" data-filter="orthopedic">Orthopedics</button>
+                        <button class="filter-btn" data-filter="gynecology">Gynecology</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors Cards Grid -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row g-4" id="doctors-list-container">
+                
+                <!-- Dr. Niazi -->
+                <div class="col-lg-4 col-md-6 doctor-card-item" data-specialty="general">
+                    <div class="doctor-card">
+                        <div class="doctor-img-box">
+                            <img src="assets/images/dr_niazi.jpg" alt="Dr. Niazi Portrait" class="doctor-img">
+                            <span class="doctor-badge">Senior Surgeon</span>
+                        </div>
+                        <div class="doctor-details">
+                            <div>
+                                <h4 class="doctor-name h5 text-primary-dark">Dr. Niazi</h4>
+                                <p class="doctor-specialty">General & Laparoscopic Surgery</p>
+                                <ul class="doctor-info-list">
+                                    <li><i class="bi bi-mortarboard-fill"></i> MBBS, FCPS (Surgery)</li>
+                                    <li><i class="bi bi-clock-fill"></i> Mon - Fri: 05:00 PM - 09:00 PM</li>
+                                    <li><i class="bi bi-shield-check"></i> 20+ Years Experience</li>
+                                </ul>
+                            </div>
+                            <a href="appointment.html" class="btn btn-premium-teal w-100"><i class="bi bi-calendar2-check me-2"></i>Request Appointment</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dr. Tariq Mahmood -->
+                <div class="col-lg-4 col-md-6 doctor-card-item" data-specialty="orthopedic">
+                    <div class="doctor-card">
+                        <div class="doctor-img-box">
+                            <img src="assets/images/dr_tariq.jpg" alt="Dr. Tariq Mahmood Portrait" class="doctor-img">
+                            <span class="doctor-badge">Spine Specialist</span>
+                        </div>
+                        <div class="doctor-details">
+                            <div>
+                                <h4 class="doctor-name h5 text-primary-dark">Dr. Tariq Mahmood</h4>
+                                <p class="doctor-specialty">Orthopedic & Spine Surgery</p>
+                                <ul class="doctor-info-list">
+                                    <li><i class="bi bi-mortarboard-fill"></i> MBBS, MS (Orthopedics)</li>
+                                    <li><i class="bi bi-clock-fill"></i> Mon, Wed, Fri: 03:00 PM - 06:00 PM</li>
+                                    <li><i class="bi bi-shield-check"></i> 15+ Years Experience</li>
+                                </ul>
+                            </div>
+                            <a href="appointment.html" class="btn btn-premium-teal w-100"><i class="bi bi-calendar2-check me-2"></i>Request Appointment</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dr. M. Anwar -->
+                <div class="col-lg-4 col-md-6 doctor-card-item" data-specialty="urology">
+                    <div class="doctor-card">
+                        <div class="doctor-img-box">
+                            <img src="assets/images/dr_anwar.jpg" alt="Dr. M. Anwar Portrait" class="doctor-img">
+                            <span class="doctor-badge">Senior Urologist</span>
+                        </div>
+                        <div class="doctor-details">
+                            <div>
+                                <h4 class="doctor-name h5 text-primary-dark">Dr. M. Anwar</h4>
+                                <p class="doctor-specialty">Urology & Lithotripsy Specialist</p>
+                                <ul class="doctor-info-list">
+                                    <li><i class="bi bi-mortarboard-fill"></i> MBBS, FCPS (Urology)</li>
+                                    <li><i class="bi bi-clock-fill"></i> Tue, Thu, Sat: 04:00 PM - 08:00 PM</li>
+                                    <li><i class="bi bi-shield-check"></i> 18+ Years Experience</li>
+                                </ul>
+                            </div>
+                            <a href="appointment.html" class="btn btn-premium-teal w-100"><i class="bi bi-calendar2-check me-2"></i>Request Appointment</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dr. Aisha Niazi -->
+                <div class="col-lg-4 col-md-6 doctor-card-item" data-specialty="gynecology">
+                    <div class="doctor-card">
+                        <div class="doctor-img-box">
+                            <img src="assets/images/dr_aisha.jpg" alt="Dr. Aisha Niazi Portrait" class="doctor-img">
+                            <span class="doctor-badge">Gynecologist</span>
+                        </div>
+                        <div class="doctor-details">
+                            <div>
+                                <h4 class="doctor-name h5 text-primary-dark">Dr. Aisha Niazi</h4>
+                                <p class="doctor-specialty">Gynecology & Obstetrician</p>
+                                <ul class="doctor-info-list">
+                                    <li><i class="bi bi-mortarboard-fill"></i> MBBS, FCPS (Gynae & Obs)</li>
+                                    <li><i class="bi bi-clock-fill"></i> Mon - Sat: 11:00 AM - 02:00 PM</li>
+                                    <li><i class="bi bi-shield-check"></i> 12+ Years Experience</li>
+                                </ul>
+                            </div>
+                            <a href="appointment.html" class="btn btn-premium-teal w-100"><i class="bi bi-calendar2-check me-2"></i>Request Appointment</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dr. Kamran Malik -->
+                <div class="col-lg-4 col-md-6 doctor-card-item" data-specialty="general">
+                    <div class="doctor-card">
+                        <div class="doctor-img-box">
+                            <img src="assets/images/dr_kamran.jpg" alt="Dr. Kamran Malik Portrait" class="doctor-img">
+                            <span class="doctor-badge">Assoc. Surgeon</span>
+                        </div>
+                        <div class="doctor-details">
+                            <div>
+                                <h4 class="doctor-name h5 text-primary-dark">Dr. Kamran Malik</h4>
+                                <p class="doctor-specialty">General Surgery Consultant</p>
+                                <ul class="doctor-info-list">
+                                    <li><i class="bi bi-mortarboard-fill"></i> MBBS, MRCS (UK)</li>
+                                    <li><i class="bi bi-clock-fill"></i> Mon - Sat: 09:00 AM - 01:00 PM</li>
+                                    <li><i class="bi bi-shield-check"></i> 8+ Years Experience</li>
+                                </ul>
+                            </div>
+                            <a href="appointment.html" class="btn btn-premium-teal w-100"><i class="bi bi-calendar2-check me-2"></i>Request Appointment</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dr. Zainab Niazi -->
+                <div class="col-lg-4 col-md-6 doctor-card-item" data-specialty="urology">
+                    <div class="doctor-card">
+                        <div class="doctor-img-box">
+                            <img src="assets/images/dr_zainab.jpg" alt="Dr. Zainab Niazi Portrait" class="doctor-img">
+                            <span class="doctor-badge">Consultant</span>
+                        </div>
+                        <div class="doctor-details">
+                            <div>
+                                <h4 class="doctor-name h5 text-primary-dark">Dr. Zainab Niazi</h4>
+                                <p class="doctor-specialty">Urological Diagnostics Consultant</p>
+                                <ul class="doctor-info-list">
+                                    <li><i class="bi bi-mortarboard-fill"></i> MBBS, FCPS</li>
+                                    <li><i class="bi bi-clock-fill"></i> Mon - Thu: 02:00 PM - 05:00 PM</li>
+                                    <li><i class="bi bi-shield-check"></i> 7 Years Experience</li>
+                                </ul>
+                            </div>
+                            <a href="appointment.html" class="btn btn-premium-teal w-100"><i class="bi bi-calendar2-check me-2"></i>Request Appointment</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="pt-5 pb-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <a class="navbar-brand text-white mb-3" href="index.html" style="display: inline-flex;">
+                        <i class="bi bi-heart-pulse-fill text-gold me-2" style="font-size: 2rem;"></i>
+                        <div>
+                            <span class="d-block lh-1 text-white fs-4">NIAZI</span>
+                            <span class="d-block lh-1 text-gold small fw-semibold" style="font-size: 0.75rem; letter-spacing: 1.5px;">SURGICAL COMPLEX</span>
+                        </div>
+                    </a>
+                    <p >A premier health facility specialized in complex surgeries, state-of-the-art diagnostics, and ICU patient recovery support. Committed to the health of our community.</p>
+                    <div class="footer-social-links mt-2">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-youtube"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 col-xs-12">
+                    <h4>Quick Links</h4>
+                    <ul class="list-unstyled mt-3">
+                        <li class="mb-2"><a href="index.html">Home</a></li>
+                        <li class="mb-2"><a href="about.html">About Us</a></li>
+                        <li class="mb-2"><a href="services.html">Departments</a></li>
+                        <li class="mb-2"><a href="doctors.html">Our Doctors</a></li>
+                        <li class="mb-2"><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 col-xs-12">
+                    <h4>Departments</h4>
+                    <ul class="list-unstyled mt-3">
+                        <li class="mb-2"><a href="services.html">General Surgery</a></li>
+                        <li class="mb-2"><a href="services.html">Laparoscopic Surgery</a></li>
+                        <li class="mb-2"><a href="services.html">Urology & Lithotripsy</a></li>
+                        <li class="mb-2"><a href="services.html">Orthopedics & Spine</a></li>
+                        <li class="mb-2"><a href="services.html">Gynecology & Obstetric</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4>Contact Info</h4>
+                    <ul class="list-unstyled mt-3 ">
+                        <li class="mb-3 d-flex align-items-start">
+                            <i class="bi bi-geo-alt-fill text-gold me-2 fs-5"></i>
+                            <span>Shams Road Quaidabad, District Khushab, Punjab, Pakistan</span>
+                        </li>
+                        <li class="mb-3 d-flex align-items-center">
+                            <i class="bi bi-telephone-fill text-gold me-2 fs-5"></i>
+                            <a href="tel:03476040091">0347-6040091</a>
+                        </li>
+                        <li class="mb-3 d-flex align-items-center">
+                            <i class="bi bi-telephone-fill text-gold me-2 fs-5"></i>
+                            <a href="tel:0454880899">0454-880899</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bottom Footer -->
+    <div class="bottom-footer py-3 text-center">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 <span>Niazi Surgical Complex</span>. All Rights Reserved.</p>
+        </div>
+    </div>
+
+    <!-- STICKY ICONS -->
+    <a href="#" id="scroll" class="btn btn-primary" title="Back to Top"><i class="bi bi-chevron-up"></i></a>
+    
+    <a href="https://wa.me/923476040091" id="whatsapp" title="Whatsapp"></a>
+
+    <a href="tel:+923476040091" id="call" title="Call"></a>
+
+    <!-- Bootstrap Bundle with Popper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
